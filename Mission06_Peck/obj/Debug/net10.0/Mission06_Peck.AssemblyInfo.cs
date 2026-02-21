@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Mission06_Peck")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b9b973bc4e2834951af4559a8b887ef529a13355")]
 [assembly: System.Reflection.AssemblyProductAttribute("Mission06_Peck")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Mission06_Peck")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

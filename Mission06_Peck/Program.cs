@@ -6,7 +6,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 builder.Services.AddDbContext<FormContext>(options =>
-    options.UseSqlite("Data Source=movies.db"));
+    options.UseSqlite($"Data Source={builder.Environment.ContentRootPath}/JoelHiltonMovieCollection.sqlite"));  //changed to new db for mission 7
 
 
 var app = builder.Build();
